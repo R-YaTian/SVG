@@ -31,7 +31,7 @@
     <PackageReleaseNotes>
       Supports multiple targets v4.5.2 and v4.0
     </PackageReleaseNotes>
-    <PackageProjectUrl>https://github.com/vvvv/SVG</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/R-YaTian/SVG</PackageProjectUrl>
     <PackageIconUrl>https://www.w3.org/Icons/SVG/svg-logo-v.png</PackageIconUrl>
     <PackageIcon>svg-logo-v.png</PackageIcon>
     <LangVersion>7.3</LangVersion>
